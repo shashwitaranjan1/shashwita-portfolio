@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHASHWITA RANJAN — Creative Developer Portfolio</title>
+  <meta name="description" content="Pink kinetic portfolio of Shashwita Ranjan — UPES B.Tech CSE specializing in Gaming & Graphics (2025–29), interactive games, Blender 3D models, C craft, and Canva print design." />
+  <meta name="theme-color" content="#ff98a2" />
+  <meta property="og:title" content="SHASHWITA RANJAN — Creative Developer Portfolio" />
+  <meta property="og:description" content="Lenis-inspired pink kinetic portfolio of Shashwita Ranjan — B.Tech CSE (Gaming & Graphics) at UPES, Cosmic Loom game, Blender 3D models & Self-Healing Journal." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/shashwita-portrait.jpg" />
+
+  <!-- Custom Pink Blackletter Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff98a2'/%3E%3Cpath d='M22 10H52L43 19H13Z M13 19H25L20 31H10Z M10 31H24L53 41H39Z M41 41H53L47 51H35Z M16 49H46L37 58H7Z' fill='%230b0508'/%3E%3C/svg%3E" />
+
+  <!-- Typography: Anton (Lenis Display), Panchang (Lenis Wide), Space Grotesk & Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=panchang@700,800&display=swap" rel="stylesheet" />
+
+  <!-- Lenis Smooth Scroll CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+
+  <!-- =========================================================================
+       HIDDEN SVG GLYPH DEFINITIONS — Custom Geometric Blackletter "SHASHWITA"
+       ========================================================================= -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- S -->
+      <symbol id="glyph-s" viewBox="0 0 130 160">
+        <!-- Top gothic crown -->
+        <polygon points="44,10 124,10 100,34 20,34" />
+        <!-- Upper left cheek -->
+        <polygon points="20,34 48,34 36,68 8,68" />
+        <!-- Bold center diagonal waist -->
+        <polygon points="8,68 44,68 122,96 86,96" />
+        <!-- Lower right flank -->
+        <polygon points="94,96 122,96 110,128 82,128" />
+        <!-- Bottom gothic base -->
+        <polygon points="30,126 110,126 86,150 6,150" />
+        <!-- Sharp gothic tooth accents -->
+        <polygon points="100,34 116,34 116,49 100,41" />
+        <polygon points="14,111 30,119 30,126 14,126" />
+        <!-- Clean internal diagonal hairlines -->
+        <line x1="98" y1="34" x2="36" y2="68" stroke="currentColor" stroke-width="1.8" />
+        <line x1="86" y1="96" x2="30" y2="126" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+
+      <!-- Clean bold S mark for small 40px header emblem -->
+      <symbol id="glyph-s-mark" viewBox="0 0 130 160">
+        <polygon points="44,10 124,10 100,36 20,36" />
+        <polygon points="20,36 52,36 40,68 8,68" />
+        <polygon points="8,68 46,68 122,96 84,96" />
+        <polygon points="90,96 122,96 110,126 78,126" />
+        <polygon points="30,124 110,124 86,150 6,150" />
+      </symbol>
+
+      <!-- H -->
+      <symbol id="glyph-h" viewBox="0 0 132 160">
+        <!-- Top-left & bottom-left bevel spurs -->
+        <polygon points="4,28 32,10 60,10 32,28" />
+        <polygon points="4,150 32,130 62,130 34,150" />
+        <!-- Left twin-slit vertical pillar -->
+        <polygon points="18,26 32,16 32,134 18,144" />
+        <polygon points="38,22 58,10 58,134 38,146" />
+        <!-- Top-right & bottom-right bevel spurs -->
+        <polygon points="74,28 102,10 128,10 100,28" />
+        <polygon points="74,150 102,130 128,130 100,150" />
+        <!-- Right bold pillar -->
+        <polygon points="88,22 112,10 112,134 88,146" />
+        <!-- Angular crossbar -->
+        <polygon points="44,90 62,68 106,68 88,90" />
+        <!-- Clean internal diagonal hairlines -->
+        <line x1="58" y1="34" x2="88" y2="68" stroke="currentColor" stroke-width="1.8" />
+        <line x1="58" y1="90" x2="88" y2="128" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+
+      <!-- A -->
+      <symbol id="glyph-a" viewBox="0 0 132 160">
+        <!-- Top flat-beveled gothic apex -->
+        <polygon points="40,10 110,10 88,32 18,32" />
+        <!-- Left twin-slit leg -->
+        <polygon points="18,32 30,32 22,140 10,140" />
+        <polygon points="36,32 56,32 48,138 28,138" />
+        <polygon points="4,150 30,130 58,130 32,150" />
+        <!-- Right bold leg -->
+        <polygon points="84,28 108,10 118,138 94,146" />
+        <polygon points="76,150 102,130 128,130 102,150" />
+        <!-- Diamond crossbar -->
+        <polygon points="42,108 58,86 106,86 90,108" />
+        <!-- Clean internal hairlines -->
+        <line x1="56" y1="32" x2="92" y2="86" stroke="currentColor" stroke-width="1.8" />
+        <line x1="46" y1="108" x2="96" y2="136" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+
+      <!-- W -->
+      <symbol id="glyph-w" viewBox="0 0 172 160">
+        <!-- Three top gothic crowns -->
+        <polygon points="4,28 30,10 54,10 28,28" />
+        <polygon points="62,28 86,10 110,10 86,28" />
+        <polygon points="120,28 144,10 168,10 144,28" />
+        <!-- Left twin-slit leg -->
+        <polygon points="16,26 26,26 32,136 22,136" />
+        <polygon points="32,24 48,16 54,134 38,140" />
+        <!-- Middle bold stem -->
+        <polygon points="76,24 98,16 96,134 74,140" />
+        <!-- Right bold stem -->
+        <polygon points="134,24 156,16 144,138 122,140" />
+        <!-- Dual angled bottom troughs -->
+        <polygon points="22,150 40,128 94,128 76,150" />
+        <polygon points="80,150 98,128 146,128 128,150" />
+        <!-- Clean internal hairlines -->
+        <line x1="48" y1="32" x2="76" y2="128" stroke="currentColor" stroke-width="1.8" />
+        <line x1="98" y1="32" x2="128" y2="128" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+
+      <!-- I -->
+      <symbol id="glyph-i" viewBox="0 0 92 160">
+        <!-- Wide beveled top serif -->
+        <polygon points="26,10 88,10 66,32 4,32" />
+        <!-- Twin parallel Lenis-style center stems -->
+        <polygon points="26,42 44,26 44,126 26,142" />
+        <polygon points="50,38 68,22 68,122 50,138" />
+        <!-- Wide beveled bottom serif -->
+        <polygon points="26,128 88,128 66,150 4,150" />
+      </symbol>
+
+      <!-- T -->
+      <symbol id="glyph-t" viewBox="0 0 126 160">
+        <!-- Wide gothic crossbar -->
+        <polygon points="26,10 122,10 100,34 4,34" />
+        <!-- Twin vertical trunk -->
+        <polygon points="42,32 54,32 54,136 42,146" />
+        <polygon points="60,32 82,32 82,134 60,146" />
+        <!-- Bottom diamond foot -->
+        <polygon points="26,150 52,128 98,128 72,150" />
+        <!-- Clean internal hanging hairlines -->
+        <line x1="22" y1="34" x2="42" y2="66" stroke="currentColor" stroke-width="1.8" />
+        <line x1="100" y1="34" x2="82" y2="66" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+
+      <!-- Icons -->
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.96 10.96 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+      </symbol>
+
+      <symbol id="icon-arrow-ne" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" d="M6 18L18 6M8 6h10v10"/>
+      </symbol>
+
+      <symbol id="icon-spark" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6L12 1z"/>
+      </symbol>
+
+      <symbol id="icon-heart" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </symbol>
+
+      <symbol id="icon-replay" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5"/>
+      </symbol>
+
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-11Zm1.2-.3L12 12.6l7.8-6.4"/>
+      </symbol>
+
+      <symbol id="icon-book" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Zm0 0V19.5M8 7h8M8 11h6"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- =========================================================================
+       1. OPENING PRELOADER — Signature Lenis Pink Fullscreen Staggered Reveal
+       ========================================================================= -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__stage">
+      <!-- Top row: Even letters (S - A - H - I - A) just like L - N - S on Lenis -->
+      <div class="preloader__row preloader__row--top">
+        <span class="preloader__letter" style="--i: 0"><svg viewBox="0 0 130 160"><use href="#glyph-s"/></svg></span>
+        <span class="preloader__letter" style="--i: 2"><svg viewBox="0 0 132 160"><use href="#glyph-a"/></svg></span>
+        <span class="preloader__letter" style="--i: 4"><svg viewBox="0 0 132 160"><use href="#glyph-h"/></svg></span>
+        <span class="preloader__letter" style="--i: 6"><svg viewBox="0 0 92 160"><use href="#glyph-i"/></svg></span>
+        <span class="preloader__letter" style="--i: 8"><svg viewBox="0 0 132 160"><use href="#glyph-a"/></svg></span>
+      </div>
+      <!-- Bottom row: Odd letters (H - S - W - T) staggered in the gaps just like E - I on Lenis -->
+      <div class="preloader__row preloader__row--bottom">
+        <span class="preloader__letter" style="--i: 1"><svg viewBox="0 0 132 160"><use href="#glyph-h"/></svg></span>
+        <span class="preloader__letter" style="--i: 3"><svg viewBox="0 0 130 160"><use href="#glyph-s"/></svg></span>
+        <span class="preloader__letter" style="--i: 5"><svg viewBox="0 0 172 160"><use href="#glyph-w"/></svg></span>
+        <span class="preloader__letter" style="--i: 7"><svg viewBox="0 0 126 160"><use href="#glyph-t"/></svg></span>
+      </div>
+    </div>
+    <div class="preloader__meta">
+      <span class="preloader__tag">SHASHWITA RANJAN // PORTFOLIO</span>
+      <span class="preloader__counter" id="preloaderCounter">00%</span>
+    </div>
+  </div>
+
+  <!-- Top Fixed Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Lenis Ring Cursor & Pink Geometric Sparkle Trail -->
+  <canvas id="sparkleCanvas" class="sparkle-canvas" aria-hidden="true"></canvas>
+  <button type="button" id="sparkleToggleBtn" class="sparkle-toggle" aria-pressed="true" aria-label="Toggle pink cursor sparkle trail">✦ SPARKLES: ON</button>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Persistent 3D WebGL / Ambient Pink Glow Background -->
+  <div class="bg-stage" aria-hidden="true">
+    <canvas id="webglCanvas"></canvas>
+    <div class="bg-stage__aura"></div>
+    <div class="bg-stage__grain"></div>
+  </div>
+
+  <!-- =========================================================================
+       STICKY FROSTED 3-ZONE HEADER (Lenis Layout)
+       ========================================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__blur" aria-hidden="true"></div>
+    <nav class="site-header__inner container-grid" aria-label="Main Navigation">
+      <div class="site-header__left">
+        <a href="#about" class="nav-link" data-scroll-to="#about">About</a>
+        <a href="#projects" class="nav-link" data-scroll-to="#projects">Projects</a>
+        <a href="#blender" class="nav-link" data-scroll-to="#blender">3D Lab</a>
+      </div>
+
+      <a href="#hero" class="site-header__emblem" data-scroll-to="#hero" aria-label="Back to top — Shashwita Ranjan">
+        <svg viewBox="0 0 130 160" aria-hidden="true"><use href="#glyph-s-mark"/></svg>
+      </a>
+
+      <div class="site-header__right">
+        <a href="#journal" class="nav-link" data-scroll-to="#journal">Journal</a>
+        <a href="https://github.com/shashwitaranjan1" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+        <a href="#contact" class="nav-link" data-scroll-to="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+
+    <!-- =========================================================================
+         ACT 1: HERO SECTION (100vh Velvet Obsidian + Radiant Lenis Pink Wordmark)
+         ========================================================================= -->
+    <section id="hero" class="hero" data-theme-trigger="dark">
+      <div class="hero__inner">
+        <div class="hero__brand">
+          <h1 class="sr-only">Shashwita Ranjan — Creative Developer &amp; Interactive Builder</h1>
+          <!-- Edge-to-Edge Custom Blackletter SHASHWITA SVG Wordmark -->
+          <div class="wordmark-wrap" aria-hidden="true">
+            <svg class="wordmark" viewBox="0 0 1236 164" preserveAspectRatio="xMidYMid meet">
+              <use class="wordmark__char" style="--c:0" href="#glyph-s" x="0" y="2" width="130" height="160"/>
+              <use class="wordmark__char" style="--c:1" href="#glyph-h" x="134" y="2" width="132" height="160"/>
+              <use class="wordmark__char" style="--c:2" href="#glyph-a" x="270" y="2" width="132" height="160"/>
+              <use class="wordmark__char" style="--c:3" href="#glyph-s" x="406" y="2" width="130" height="160"/>
+              <use class="wordmark__char" style="--c:4" href="#glyph-h" x="540" y="2" width="132" height="160"/>
+              <use class="wordmark__char" style="--c:5" href="#glyph-w" x="676" y="2" width="172" height="160"/>
+              <use class="wordmark__char" style="--c:6" href="#glyph-i" x="852" y="2" width="92" height="160"/>
+              <use class="wordmark__char" style="--c:7" href="#glyph-t" x="948" y="2" width="126" height="160"/>
+              <use class="wordmark__char" style="--c:8" href="#glyph-a" x="1078" y="2" width="132" height="160"/>
+            </svg>
+          </div>
+          <div class="hero__subtitle-row">
+            <p class="hero__subtitle" aria-label="Ranjan — Creative Developer">RANJAN</p>
+            <span class="hero__badge">UPES B.TECH CSE · GAMING &amp; GRAPHICS · 2025–29</span>
+            <span class="hero__drag-hint" aria-hidden="true">✦ DRAG TO SPIN 3D</span>
+          </div>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__meta">
+            <div class="scroll-cue">
+              <span class="scroll-cue__bar" aria-hidden="true"></span>
+              <span class="scroll-cue__text">SCROLL <br/>TO EXPLORE</span>
+            </div>
+            <p class="hero__tagline">
+              B.TECH CSE (GAMING &amp; GRAPHICS) AT UPES · 3D BLENDER, GAMES &amp; DESIGN<br/>
+              <a href="https://github.com/shashwitaranjan1" target="_blank" rel="noopener noreferrer" class="underline-link">@SHASHWITARANJAN1</a> · <a href="mailto:shashwitaranjan2005@gmail.com" class="underline-link">SHASHWITARANJAN2005@GMAIL.COM</a>
+            </p>
+          </div>
+
+          <!-- Signature Lenis Split-Pill CTAs -->
+          <div class="hero__actions">
+            <a href="https://github.com/shashwitaranjan1" target="_blank" rel="noopener noreferrer" class="split-cta">
+              <span class="split-cta__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><use href="#icon-github"/></svg>
+              </span>
+              <span class="split-cta__pill">
+                <span class="split-cta__label">GITHUB PROFILE</span>
+              </span>
+            </a>
+
+            <a href="#projects" data-scroll-to="#projects" class="split-cta">
+              <span class="split-cta__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><use href="#icon-arrow-ne"/></svg>
+              </span>
+              <span class="split-cta__pill">
+                <span class="split-cta__label">VIEW PROJECTS</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ACT 2: STICKY EDITORIAL ABOUT SECTION (Portrait + Interactive 3D UPES Pass)
+         ========================================================================= -->
+    <section id="about" class="about-section" data-theme-trigger="dark">
+      <div class="container-grid about-section__grid">
+        <div class="about-section__sticky-col">
+          <div class="about-section__sticky">
+            <h2 class="display-h2 reveal-lines">
+              <span class="line-mask"><span class="line-inner">WHO IS</span></span>
+              <span class="line-mask"><span class="line-inner text-pink">SHASHWITA?</span></span>
+            </h2>
+
+            <p class="about-section__note reveal-fade">
+              B.Tech CSE student specializing in Gaming &amp; Graphics at UPES (Batch 2025–29) — crafting interactive games, 3D Blender models &amp; bold visual design.
+            </p>
+
+            <div class="live-stats" id="githubStats">
+              <div class="live-stat">
+                <span class="live-stat__num" data-stat="repos">03</span>
+                <span class="live-stat__label">PUBLIC REPOS</span>
+              </div>
+              <div class="live-stat">
+                <span class="live-stat__num">100+</span>
+                <span class="live-stat__label">C PROGRAMS</span>
+              </div>
+              <div class="live-stat">
+                <span class="live-stat__num">25–29</span>
+                <span class="live-stat__label">UPES BATCH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about-section__content">
+          <p class="lead-copy reveal-fade">
+            Hi, I’m <strong>Shashwita Ranjan</strong> — a <strong>B.Tech Computer Science &amp; Engineering</strong> student specializing in <strong>Gaming &amp; Graphics</strong> at <strong>UPES (School of Computer Science, Batch 2025–29)</strong> who believes code should feel as expressive as art. From spinning a 12-step color-theory puzzle loom in the browser and sculpting 3D models in Blender, to drilling through 100+ C challenges and designing a gentle self-healing journal in Canva, I love making creations that are sharp, warm, and unmistakably pink.
+          </p>
+
+          <!-- Interactive 3D-Tilt Holographic Pink UPES Campus Pass -->
+          <div class="campus-pass-wrap reveal-fade">
+            <div class="campus-pass" id="upesPass" tabindex="0" aria-label="Interactive UPES Student Pass for Shashwita Ranjan, B.Tech Computer Science and Engineering, Batch 2025 to 2029">
+              <div class="campus-pass__glare" aria-hidden="true"></div>
+              <div class="campus-pass__slot" aria-hidden="true"></div>
+
+              <!-- Top Brand Strip: Custom Vector UPES Logo + Slanted Accent Stripes -->
+              <div class="campus-pass__header">
+                <div class="upes-brand">
+                  <svg class="upes-shield" viewBox="0 0 54 56" fill="none" aria-hidden="true">
+                    <!-- Sky-blue corner wedge -->
+                    <polygon points="3,4 19,4 3,20" fill="#18a0e6"/>
+                    <!-- Outer coral-to-gold U curve -->
+                    <path d="M5 24V34C5 44.5 13.5 52 24.5 52C31.5 52 37.5 48.8 41.2 43.8L35 38.2C32.4 41.6 28.6 43.8 24.4 43.8C18.2 43.8 13.2 39.2 13.2 33.2V20.5L5 24Z" fill="url(#upesWarm)"/>
+                    <!-- Crimson diagonal ribbon -->
+                    <polygon points="15,17 29,4 38,4 15,27" fill="#e63956"/>
+                    <!-- Deep indigo inner slashes -->
+                    <polygon points="18,32 45,6 50,12 24,38" fill="#46338a"/>
+                    <polygon points="29,39 49,19 49,30 37,42" fill="#2c6ed5"/>
+                    <defs>
+                      <linearGradient id="upesWarm" x1="5" y1="20" x2="36" y2="52" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#f0466c"/>
+                        <stop offset="0.55" stop-color="#f79d2e"/>
+                        <stop offset="1" stop-color="#ff98a2"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                  <div class="upes-wordmark">
+                    <span class="upes-wordmark__main">UPES</span>
+                    <span class="upes-wordmark__sub">UNIVERSITY OF TOMORROW</span>
+                  </div>
+                </div>
+
+                <div class="campus-pass__stripes" aria-hidden="true">
+                  <span class="stripe-slash"></span>
+                  <span class="stripe-slash"></span>
+                  <span class="stripe-bar"></span>
+                </div>
+              </div>
+
+              <!-- Pass Body: Photo + Academic Metadata -->
+              <div class="campus-pass__body">
+                <div class="campus-pass__left">
+                  <div class="campus-pass__photo">
+                    <img src="assets/shashwita-portrait.jpg" alt="Shashwita Ranjan student pass portrait" />
+                  </div>
+                  <div class="campus-pass__barcode" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                  <span class="campus-pass__code">UPES · CSE · ’29</span>
+                </div>
+
+                <dl class="campus-pass__details">
+                  <div class="pass-row">
+                    <dt>NAME</dt>
+                    <dd>Shashwita Ranjan</dd>
+                  </div>
+                  <div class="pass-row">
+                    <dt>SCHOOL</dt>
+                    <dd>School of Computer Science</dd>
+                  </div>
+                  <div class="pass-row">
+                    <dt>PROGRAM</dt>
+                    <dd>B.Tech CSE — Gaming &amp; Graphics</dd>
+                  </div>
+                  <div class="pass-row">
+                    <dt>BATCH</dt>
+                    <dd class="pass-batch">2025 – 2029</dd>
+                  </div>
+                  <div class="pass-row">
+                    <dt>EMAIL</dt>
+                    <dd><a href="mailto:shashwitaranjan2005@gmail.com" class="pass-email">shashwitaranjan2005@gmail.com</a></dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="campus-pass__bottom-bar" aria-hidden="true"></div>
+            </div>
+            <p class="campus-pass__hint">✦ HOVER TO TILT · PINK HOLOGRAPHIC EDITION</p>
+          </div>
+
+          <div class="pillars-list">
+            <article class="pillar reveal-fade">
+              <h3 class="wide-h3 text-pink">Playful Interactive Worlds</h3>
+              <p class="body-copy">
+                I love building browser-native experiences where mechanics and visual delight fuse together — like <em>Narayana’s Cosmic Loom</em>, a playable RYB color-weaving puzzle across six progressive chapters.
+              </p>
+            </article>
+
+            <article class="pillar reveal-fade">
+              <h3 class="wide-h3 text-pink">Gaming, Graphics &amp; Core CSE</h3>
+              <p class="body-copy">
+                Specializing in Gaming &amp; Graphics at UPES’s School of Computer Science, I blend visual 3D modeling in Blender and interactive graphics with disciplined engineering — including 100+ C exercises in my <em>100 Days Coding Challenge</em>.
+              </p>
+            </article>
+
+            <article class="pillar reveal-fade">
+              <h3 class="wide-h3 text-pink">Color, Motion &amp; Mindful Design</h3>
+              <p class="body-copy">
+                Typography, contrast, smooth momentum, and unapologetic pink palettes aren’t afterthoughts to me — whether I’m crafting an interactive website or laying out spreads for my self-healing journal in Canva.
+              </p>
+            </article>
+
+            <article class="pillar reveal-fade">
+              <h3 class="wide-h3 text-pink">Shipping Every Idea Out Loud</h3>
+              <p class="body-copy">
+                Every commit and creative draft is a stepping stone. I build in public on GitHub, experiment boldly across code and visual design, and turn curious sparks into things people can experience.
+              </p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ACT 3: SELECTED PROJECTS — PINNED HORIZONTAL SCROLL SHOWCASE
+         (Mirrors "LENIS RUNS THE WEB" opposing parallax + sticky horizontal track)
+         ========================================================================= -->
+    <section id="projects" class="projects-section" data-theme-trigger="dark">
+      <div class="container-grid projects-intro">
+        <div class="projects-intro__left" data-parallax="down">
+          <h2 class="display-h2 reveal-lines">
+            <span class="line-mask"><span class="line-inner">THINGS I’VE</span></span>
+            <span class="line-mask"><span class="line-inner text-pink">SPUN &amp; BUILT</span></span>
+          </h2>
+        </div>
+        <div class="projects-intro__right" data-parallax="up">
+          <p class="body-copy">
+            A curated scroll through my public GitHub builds and creative experiments — spanning interactive HTML5 games, structured C programs, and kinetic web design. Scroll smoothly to glide through the gallery, or click any card to inspect details.
+          </p>
+          <div class="horizontal-counter">
+            <span class="horizontal-counter__label">GALLERY TRACK</span>
+            <span class="horizontal-counter__bar"><span id="galleryProgressBar"></span></span>
+            <span class="horizontal-counter__num" id="galleryCounter">01 / 05</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tall Scroll Runway pinning the horizontal card track -->
+      <div class="horizontal-runway" id="horizontalRunway">
+        <div class="horizontal-sticky">
+          <div class="horizontal-track" id="horizontalTrack">
+
+            <!-- CARD 1: Cosmic Loom Color Theory -->
+            <article class="project-card" data-project="cosmic-loom" tabindex="0" role="button" aria-label="Open details for Cosmic Loom Color Theory">
+              <div class="project-card__media project-art--loom">
+                <span class="project-card__badge">FEATURED</span>
+                <span class="project-card__index">01</span>
+                <!-- Bespoke Cosmic Loom & 12-Step RYB Wheel Visual -->
+                <svg class="art-svg" viewBox="0 0 480 360" fill="none" aria-hidden="true">
+                  <rect width="480" height="360" fill="#120713"/>
+                  <circle cx="240" cy="180" r="145" fill="url(#loomGlow)" opacity="0.7"/>
+                  <!-- Weaving grid threads -->
+                  <g stroke="#ff98a2" stroke-opacity="0.22" stroke-width="1">
+                    <line x1="60" y1="60" x2="420" y2="60"/><line x1="60" y1="100" x2="420" y2="100"/>
+                    <line x1="60" y1="140" x2="420" y2="140"/><line x1="60" y1="180" x2="420" y2="180"/>
+                    <line x1="60" y1="220" x2="420" y2="220"/><line x1="60" y1="260" x2="420" y2="260"/>
+                    <line x1="60" y1="300" x2="420" y2="300"/>
+                    <line x1="100" y1="30" x2="100" y2="330"/><line x1="140" y1="30" x2="140" y2="330"/>
+                    <line x1="180" y1="30" x2="180" y2="330"/><line x1="220" y1="30" x2="220" y2="330"/>
+                    <line x1="260" y1="30" x2="260" y2="330"/><line x1="300" y1="30" x2="300" y2="330"/>
+                    <line x1="340" y1="30" x2="340" y2="330"/><line x1="380" y1="30" x2="380" y2="330"/>
+                  </g>
+                  <!-- 12-step RYB glowing ring -->
+                  <g transform="translate(240 180)">
+                    <circle r="92" stroke="#ff98a2" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.65"/>
+                    <circle r="56" stroke="#ffd1dc" stroke-width="1" opacity="0.5"/>
+                    <circle cx="0" cy="-92" r="14" fill="#ff4d79"/>
+                    <circle cx="46" cy="-80" r="11" fill="#ff846b"/>
+                    <circle cx="80" cy="-46" r="11" fill="#ffcf6b"/>
+                    <circle cx="92" cy="0" r="14" fill="#ffe680"/>
+                    <circle cx="80" cy="46" r="11" fill="#a8e6a3"/>
+                    <circle cx="46" cy="80" r="11" fill="#6be2d0"/>
+                    <circle cx="0" cy="92" r="14" fill="#639bff"/>
+                    <circle cx="-46" cy="80" r="11" fill="#906bff"/>
+                    <circle cx="-80" cy="46" r="11" fill="#d06bff"/>
+                    <circle cx="-92" cy="0" r="14" fill="#ff6bc1"/>
+                    <circle cx="-80" cy="-46" r="11" fill="#ff98a2"/>
+                    <circle cx="-46" cy="-80" r="11" fill="#ff5e8e"/>
+                    <!-- Central weaving diamond -->
+                    <polygon points="0,-32 32,0 0,32 -32,0" fill="#ff98a2" fill-opacity="0.22" stroke="#ff98a2" stroke-width="2"/>
+                    <circle r="10" fill="#fff0f3"/>
+                  </g>
+                  <!-- Spool indicators -->
+                  <rect x="134" y="312" width="28" height="10" rx="5" fill="#ff4d79"/>
+                  <rect x="172" y="312" width="28" height="10" rx="5" fill="#ff98a2"/>
+                  <rect x="210" y="312" width="28" height="10" rx="5" fill="#ffd97d"/>
+                  <rect x="248" y="312" width="28" height="10" rx="5" fill="#70b5ff"/>
+                  <rect x="286" y="312" width="28" height="10" rx="5" fill="#fff0f3"/>
+                  <rect x="324" y="312" width="28" height="10" rx="5" fill="#5e3a5c"/>
+                  <defs>
+                    <radialGradient id="loomGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 180) rotate(90) scale(145)">
+                      <stop stop-color="#ff6ca3" stop-opacity="0.65"/>
+                      <stop offset="1" stop-color="#120713" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                </svg>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__top">
+                  <h3 class="project-card__title">Cosmic Loom: Varna-Vyuha</h3>
+                  <span class="project-card__lang">HTML5 · GAME</span>
+                </div>
+                <p class="project-card__desc">
+                  A 12-step RYB colour-theory weaving game set on a cosmic loom — mix layered pigments, Moonlight tints &amp; Kajjala shades across 6 chapters.
+                </p>
+                <div class="project-card__footer">
+                  <button type="button" class="play-game-chip" data-play-loom aria-label="Play Cosmic Loom right now">▶ PLAY GAME</button>
+                  <span class="project-card__link">Inspect ↗</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CARD 2: Glitter Glam Guesswork (C_Project) -->
+            <article class="project-card" data-project="c-project" tabindex="0" role="button" aria-label="Open details for Glitter Glam Guesswork">
+              <div class="project-card__media project-art--glam">
+                <span class="project-card__badge">FEATURED</span>
+                <span class="project-card__index">02</span>
+                <!-- Bespoke Retro Pink Glam Terminal Art -->
+                <svg class="art-svg" viewBox="0 0 480 360" fill="none" aria-hidden="true">
+                  <rect width="480" height="360" fill="#160711"/>
+                  <circle cx="380" cy="70" r="130" fill="#ff5c93" opacity="0.22"/>
+                  <circle cx="95" cy="300" r="115" fill="#ff98a2" opacity="0.18"/>
+                  <!-- Stylized Terminal Window (spaced cleanly below FEATURED badge & 02 index) -->
+                  <rect x="44" y="64" width="392" height="256" rx="16" fill="#0c0409" stroke="#ff98a2" stroke-opacity="0.65" stroke-width="1.5"/>
+                  <rect x="44" y="64" width="392" height="32" rx="16" fill="#ff98a2" fill-opacity="0.14"/>
+                  <circle cx="70" cy="80" r="5" fill="#ff4d80"/>
+                  <circle cx="88" cy="80" r="5" fill="#ff98a2"/>
+                  <circle cx="106" cy="80" r="5" fill="#ffd6e0"/>
+                  <text x="132" y="85" fill="#ff98a2" font-family="monospace" font-size="12" letter-spacing="1.5">glitter_glam_guesswork.c</text>
+                  <!-- Code & Quiz lines -->
+                  <text x="68" y="130" fill="#ff98a2" font-family="monospace" font-size="13" font-weight="bold">struct Question { char prompt[]; };</text>
+                  <text x="68" y="160" fill="#ffdde5" font-family="monospace" font-size="14">&gt; ✨ GLITTER GLAM GUESSWORK ✨</text>
+                  <rect x="68" y="178" width="344" height="32" rx="8" fill="#ff98a2" fill-opacity="0.16" stroke="#ff98a2" stroke-width="1"/>
+                  <text x="84" y="199" fill="#ffffff" font-family="monospace" font-size="13">[A] Sparkle &amp; Struct Precision  ★</text>
+                  <rect x="68" y="218" width="344" height="28" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ff98a2" stroke-opacity="0.25"/>
+                  <text x="84" y="237" fill="#c99aa6" font-family="monospace" font-size="12">[B] Interactive CLI Quiz Engine</text>
+                  <rect x="68" y="254" width="344" height="28" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ff98a2" stroke-opacity="0.25"/>
+                  <text x="84" y="273" fill="#c99aa6" font-family="monospace" font-size="12">[C] Clean MIT-Licensed C99</text>
+                  <!-- Sparkle stars -->
+                  <path d="M404 114l4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10z" fill="#ff98a2"/>
+                  <path d="M380 288l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7z" fill="#ffd1dc"/>
+                </svg>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__top">
+                  <h3 class="project-card__title">Glitter Glam Guesswork</h3>
+                  <span class="project-card__lang">C · CLI QUIZ</span>
+                </div>
+                <p class="project-card__desc">
+                  A charming, struct-powered multiple-choice CLI quiz game written in pure C (<code>C_Project</code>), pairing clean memory patterns with glam personality.
+                </p>
+                <div class="project-card__footer">
+                  <span class="project-card__link">Inspect Project ↗</span>
+                  <span class="project-card__year">2025</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CARD 3: 100 Days Coding Challenge -->
+            <article class="project-card" data-project="100-days" tabindex="0" role="button" aria-label="Open details for 100 Days Coding Challenge">
+              <div class="project-card__media project-art--100days">
+                <span class="project-card__badge">PINNED</span>
+                <span class="project-card__index">03</span>
+                <!-- Bespoke Pink Contribution & 100-Day Algorithmic Matrix Art -->
+                <svg class="art-svg" viewBox="0 0 480 360" fill="none" aria-hidden="true">
+                  <rect width="480" height="360" fill="#11060c"/>
+                  <!-- Pink algorithmic heatmap grid -->
+                  <g transform="translate(54 56)">
+                    <!-- Row 1 -->
+                    <rect x="0" y="0" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.25"/>
+                    <rect x="34" y="0" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.75"/>
+                    <rect x="68" y="0" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="102" y="0" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.5"/>
+                    <rect x="136" y="0" width="26" height="26" rx="5" fill="#ff98a2"/>
+                    <rect x="170" y="0" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="204" y="0" width="26" height="26" rx="5" fill="#ffd1dc"/>
+                    <rect x="238" y="0" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.6"/>
+                    <rect x="272" y="0" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="306" y="0" width="26" height="26" rx="5" fill="#ff98a2"/>
+                    <rect x="340" y="0" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.35"/>
+                    <!-- Row 2 -->
+                    <rect x="0" y="34" width="26" height="26" rx="5" fill="#ff98a2"/>
+                    <rect x="34" y="34" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="68" y="34" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.45"/>
+                    <rect x="102" y="34" width="26" height="26" rx="5" fill="#ffd1dc"/>
+                    <rect x="136" y="34" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="170" y="34" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.8"/>
+                    <rect x="204" y="34" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.3"/>
+                    <rect x="238" y="34" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="272" y="34" width="26" height="26" rx="5" fill="#ffd1dc"/>
+                    <rect x="306" y="34" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="340" y="34" width="26" height="26" rx="5" fill="#ff98a2"/>
+                    <!-- Row 3 -->
+                    <rect x="0" y="68" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="34" y="68" width="26" height="26" rx="5" fill="#ffd1dc"/>
+                    <rect x="68" y="68" width="26" height="26" rx="5" fill="#ff98a2"/>
+                    <rect x="102" y="68" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="136" y="68" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.5"/>
+                    <rect x="170" y="68" width="26" height="26" rx="5" fill="#ffd1dc"/>
+                    <rect x="204" y="68" width="26" height="26" rx="5" fill="#ff4d80"/>
+                    <rect x="238" y="68" width="26" height="26" rx="5" fill="#ff98a2"/>
+                    <rect x="272" y="68" width="26" height="26" rx="5" fill="#ff98a2" opacity="0.4"/>
+                    <rect x="306" y="68" width="26" height="26" rx="5" fill="#ffd1dc"/>
+                    <rect x="340" y="68" width="26" height="26" rx="5" fill="#ff4d80"/>
+                  </g>
+                  <!-- Big editorial numeric callout -->
+                  <text x="54" y="246" fill="#ff98a2" font-family="Anton, sans-serif" font-size="82" letter-spacing="2">100 DAYS</text>
+                  <text x="56" y="282" fill="#ffdde5" font-family="monospace" font-size="13" letter-spacing="2">118 VERIFIED C FILES // Q1.c → Q100+</text>
+                  <rect x="54" y="302" width="366" height="6" rx="3" fill="#ff98a2" opacity="0.22"/>
+                  <rect x="54" y="302" width="320" height="6" rx="3" fill="#ff98a2"/>
+                </svg>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__top">
+                  <h3 class="project-card__title">100 Days Coding Challenge</h3>
+                  <span class="project-card__lang">C · 118 FILES</span>
+                </div>
+                <p class="project-card__desc">
+                  My pinned GitHub milestone — 118 structured C programs and verified outputs sharpening loops, arrays, pointers, and algorithmic thinking.
+                </p>
+                <div class="project-card__footer">
+                  <span class="project-card__link">Inspect Project ↗</span>
+                  <span class="project-card__year">2025</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CARD 4: A Manual to Yourself — Self-Healing Journal (Real Canva Cover!) -->
+            <article class="project-card" data-project="healing-journal" tabindex="0" role="button" aria-label="Open details for A Manual to Yourself — Self-Healing Journal">
+              <div class="project-card__media project-art--journal-real">
+                <span class="project-card__badge">IN PROGRESS</span>
+                <span class="project-card__index">04</span>
+                <div class="journal-card-thumb-stage">
+                  <img src="assets/journal/page-01-cover.jpg" alt="Journal: A Manual to Yourself — Cover designed in Canva by Shashwita Ranjan" class="journal-card-thumb journal-card-thumb--front" />
+                  <img src="assets/journal/page-06-letter.jpg" alt="A Letter to Yourself spread preview" class="journal-card-thumb journal-card-thumb--back" />
+                </div>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__top">
+                  <h3 class="project-card__title">A Manual to Yourself</h3>
+                  <span class="project-card__lang">CANVA · PRINT</span>
+                </div>
+                <p class="project-card__desc">
+                  My work-in-progress printable self-healing journal designed by hand in Canva — watercolor botanicals, gingham textures, and tender self-reflection spreads.
+                </p>
+                <div class="project-card__footer">
+                  <span class="project-card__link">Flip 8 Real Pages ↗</span>
+                  <span class="project-card__year">WIP ’26</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CARD 5: Pink Kinetic Portfolio -->
+            <article class="project-card" data-project="portfolio" tabindex="0" role="button" aria-label="Open details for Pink Kinetic Portfolio">
+              <div class="project-card__media project-art--portfolio">
+                <span class="project-card__badge">LIVE NOW</span>
+                <span class="project-card__index">05</span>
+                <!-- Bespoke Mini Lenis-Pink Motion Preview -->
+                <svg class="art-svg" viewBox="0 0 480 360" fill="none" aria-hidden="true">
+                  <rect width="480" height="360" fill="#ff98a2"/>
+                  <rect x="26" y="26" width="428" height="308" rx="18" fill="#0b0508"/>
+                  <circle cx="240" cy="240" r="120" fill="#ff98a2" opacity="0.32"/>
+                  <!-- Smooth Bezier Curve visualizing Lenis Easing -->
+                  <path d="M56 270 C 140 270, 155 110, 424 110" stroke="#ff98a2" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="165" cy="195" r="7" fill="#fff0f3" stroke="#ff98a2" stroke-width="3"/>
+                  <text x="56" y="102" fill="#ff98a2" font-family="Anton, sans-serif" font-size="54" letter-spacing="3">SHASHWITA</text>
+                  <text x="56" y="132" fill="#ffdde5" font-family="monospace" font-size="12" letter-spacing="3">LENIS SMOOTH SCROLL · THREE.JS · CUSTOM SVG</text>
+                  <rect x="56" y="286" width="110" height="24" rx="12" fill="#ff98a2"/>
+                  <text x="74" y="302" fill="#0b0508" font-family="sans-serif" font-size="10" font-weight="900">PINK EDITION</text>
+                </svg>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__top">
+                  <h3 class="project-card__title">Pink Kinetic Portfolio</h3>
+                  <span class="project-card__lang">LENIS · 3D WEBGL</span>
+                </div>
+                <p class="project-card__desc">
+                  This very site! Crafted with custom neo-gothic SVG typography, authentic Lenis inertia, a 3D rose-chrome WebGL loom, and scroll theme wipes.
+                </p>
+                <div class="project-card__footer">
+                  <span class="project-card__link">Inspect Architecture ↗</span>
+                  <span class="project-card__year">2026</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Showcase CTAs (Mirrors Lenis's twin bottom prompts) -->
+      <div class="container-grid projects-cta-row">
+        <div class="projects-cta-block">
+          <p class="micro-label">WANT TO SEE EVERY COMMIT?</p>
+          <a href="https://github.com/shashwitaranjan1?tab=repositories" target="_blank" rel="noopener noreferrer" class="split-cta">
+            <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-github"/></svg></span>
+            <span class="split-cta__pill"><span class="split-cta__label">ALL REPOSITORIES</span></span>
+          </a>
+        </div>
+        <div class="projects-cta-block">
+          <p class="micro-label">BUILDING SOMETHING CREATIVE?</p>
+          <a href="#contact" data-scroll-to="#contact" class="split-cta">
+            <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-spark"/></svg></span>
+            <span class="split-cta__pill"><span class="split-cta__label">COLLABORATE WITH ME</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ACT 3B: 3D BLENDER STUDIO — ALL 6 REAL BLENDER MODELS LIVE IN 3D
+         Hover any part, edge, or side to reveal radiant pink wireframe topology!
+         ========================================================================= -->
+    <section id="blender" class="blender-section" data-theme-trigger="dark">
+      <div class="container-grid blender-intro">
+        <div class="blender-intro__left">
+          <span class="blender-eyebrow">✦ BLENDER 3D SCULPT LAB · ALL 6 MODELS LIVE</span>
+          <h2 class="display-h2 reveal-lines">
+            <span class="line-mask"><span class="line-inner">BLENDER 3D</span></span>
+            <span class="line-mask"><span class="line-inner text-pink">MESH GALLERY</span></span>
+          </h2>
+        </div>
+        <div class="blender-intro__right">
+          <p class="body-copy">
+            Six original 3D props, characters, and silhouettes I modeled in Blender — rendered live right in your browser. Glide your cursor across any edge, bevel, or surface to reveal its real pink wireframe topology, or drag to orbit 360°.
+          </p>
+          <span class="blender-tip">✦ HOVER ANY EDGE OR SIDE FOR PINK WIREFRAME · DRAG TO ROTATE</span>
+        </div>
+      </div>
+
+      <div class="container-grid blender-grid-wrap">
+        <div class="blender-bento">
+
+          <!-- 01: Alien Spaceship -->
+          <article class="blender-card" data-model="alien-spaceship">
+            <div class="blender-card__viewport" aria-label="Interactive 3D Alien Spaceship model — hover for pink wireframe, drag to rotate">
+              <canvas class="blender-card__canvas"></canvas>
+              <div class="blender-card__hud">
+                <span class="blender-card__num">01</span>
+                <div class="blender-card__btns">
+                  <button type="button" class="blender-wire-btn" aria-pressed="false">WIREFRAME</button>
+                  <button type="button" class="blender-inspect-btn" aria-label="Inspect Alien Spaceship in fullscreen 3D studio">⤢ 3D</button>
+                </div>
+              </div>
+              <span class="blender-card__hover-tag">HOVER SURFACE · DRAG 360°</span>
+            </div>
+            <div class="blender-card__meta">
+              <div>
+                <h3 class="blender-card__title">Alien Spaceship</h3>
+                <p class="blender-card__sub">Mirrored Subdivision Hull · Sci-Fi Craft</p>
+              </div>
+              <span class="blender-card__stats">301 VERTS · 588 EDGES</span>
+            </div>
+          </article>
+
+          <!-- 02: Heart Head (with Easter Egg Playable Mini-Game!) -->
+          <article class="blender-card" data-model="heart-head">
+            <div class="blender-card__viewport" aria-label="Interactive 3D Heart Head character model — hover for pink wireframe, double-click to play Heart Head Catch">
+              <canvas class="blender-card__canvas"></canvas>
+              <div class="blender-card__hud">
+                <span class="blender-card__num">02</span>
+                <div class="blender-card__btns">
+                  <button type="button" class="blender-heart-btn" data-open-heart-game aria-label="Play secret Heart Head Catch mini-game">♥ PLAY</button>
+                  <button type="button" class="blender-wire-btn" aria-pressed="false">WIREFRAME</button>
+                  <button type="button" class="blender-inspect-btn" aria-label="Inspect Heart Head in fullscreen 3D studio">⤢ 3D</button>
+                </div>
+              </div>
+              <span class="blender-card__hover-tag">DBL-CLICK FOR MINI-GAME ♥</span>
+            </div>
+            <div class="blender-card__meta">
+              <div>
+                <h3 class="blender-card__title">Heart Head</h3>
+                <p class="blender-card__sub">Symmetrical 3D Character Sculpt</p>
+              </div>
+              <span class="blender-card__stats">4021 VERTS · 8260 EDGES</span>
+            </div>
+          </article>
+
+          <!-- 03: Guitar -->
+          <article class="blender-card" data-model="guitar">
+            <div class="blender-card__viewport" aria-label="Interactive 3D Guitar model — hover for pink wireframe, drag to rotate">
+              <canvas class="blender-card__canvas"></canvas>
+              <div class="blender-card__hud">
+                <span class="blender-card__num">03</span>
+                <div class="blender-card__btns">
+                  <button type="button" class="blender-wire-btn" aria-pressed="false">WIREFRAME</button>
+                  <button type="button" class="blender-inspect-btn" aria-label="Inspect Guitar in fullscreen 3D studio">⤢ 3D</button>
+                </div>
+              </div>
+              <span class="blender-card__hover-tag">HOVER SURFACE · DRAG 360°</span>
+            </div>
+            <div class="blender-card__meta">
+              <div>
+                <h3 class="blender-card__title">Guitar</h3>
+                <p class="blender-card__sub">Multi-Mesh Instrument · Fretboard &amp; Body</p>
+              </div>
+              <span class="blender-card__stats">770 VERTS · 1440 EDGES</span>
+            </div>
+          </article>
+
+          <!-- 04: Audio Cassette -->
+          <article class="blender-card" data-model="audio-cassette">
+            <div class="blender-card__viewport" aria-label="Interactive 3D Audio Cassette model — hover for pink wireframe, drag to rotate">
+              <canvas class="blender-card__canvas"></canvas>
+              <div class="blender-card__hud">
+                <span class="blender-card__num">04</span>
+                <div class="blender-card__btns">
+                  <button type="button" class="blender-wire-btn" aria-pressed="false">WIREFRAME</button>
+                  <button type="button" class="blender-inspect-btn" aria-label="Inspect Audio Cassette in fullscreen 3D studio">⤢ 3D</button>
+                </div>
+              </div>
+              <span class="blender-card__hover-tag">HOVER SURFACE · DRAG 360°</span>
+            </div>
+            <div class="blender-card__meta">
+              <div>
+                <h3 class="blender-card__title">Audio Cassette</h3>
+                <p class="blender-card__sub">Retro Dual-Reel Tape Shell</p>
+              </div>
+              <span class="blender-card__stats">472 VERTS · 744 EDGES</span>
+            </div>
+          </article>
+
+          <!-- 05: Floppy Disk -->
+          <article class="blender-card" data-model="floppy-disk">
+            <div class="blender-card__viewport" aria-label="Interactive 3D Floppy Disk model — hover for pink wireframe, drag to rotate">
+              <canvas class="blender-card__canvas"></canvas>
+              <div class="blender-card__hud">
+                <span class="blender-card__num">05</span>
+                <div class="blender-card__btns">
+                  <button type="button" class="blender-wire-btn" aria-pressed="false">WIREFRAME</button>
+                  <button type="button" class="blender-inspect-btn" aria-label="Inspect Floppy Disk in fullscreen 3D studio">⤢ 3D</button>
+                </div>
+              </div>
+              <span class="blender-card__hover-tag">HOVER SURFACE · DRAG 360°</span>
+            </div>
+            <div class="blender-card__meta">
+              <div>
+                <h3 class="blender-card__title">Floppy Disk</h3>
+                <p class="blender-card__sub">Vintage 3.5&quot; Storage Prop</p>
+              </div>
+              <span class="blender-card__stats">126 VERTS · 213 EDGES</span>
+            </div>
+          </article>
+
+          <!-- 06: Chair & Table -->
+          <article class="blender-card" data-model="chair-table">
+            <div class="blender-card__viewport" aria-label="Interactive 3D Chair and Table model — hover for pink wireframe, drag to rotate">
+              <canvas class="blender-card__canvas"></canvas>
+              <div class="blender-card__hud">
+                <span class="blender-card__num">06</span>
+                <div class="blender-card__btns">
+                  <button type="button" class="blender-wire-btn" aria-pressed="false">WIREFRAME</button>
+                  <button type="button" class="blender-inspect-btn" aria-label="Inspect Chair and Table in fullscreen 3D studio">⤢ 3D</button>
+                </div>
+              </div>
+              <span class="blender-card__hover-tag">HOVER SURFACE · DRAG 360°</span>
+            </div>
+            <div class="blender-card__meta">
+              <div>
+                <h3 class="blender-card__title">Chair &amp; Table</h3>
+                <p class="blender-card__sub">Low-Poly Interior Furniture Pair</p>
+              </div>
+              <span class="blender-card__stats">120 VERTS · 232 EDGES</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ACT 4: DRAMATIC SCALE & THEME-INVERSION WIPE (Dark Velvet -> Sakura Blush)
+         (Mirrors Lenis's "SO WE BUILT / WEB SCROLLING / ENTER LENIS" wipe!)
+         ========================================================================= -->
+    <section id="wipeSection" class="wipe-section" aria-label="Theme Transition">
+      <div class="wipe-sticky" id="wipeSticky">
+        <div class="wipe-curtain" id="wipeCurtain" aria-hidden="true"></div>
+        <div class="wipe-stage" id="wipeStage">
+          <div class="wipe-top">
+            <span class="wipe-display wipe-display--light">SO I CRAFT</span>
+            <span class="wipe-display wipe-display--pink">DIGITAL SPACES</span>
+          </div>
+          <div class="wipe-center" id="wipeCenter">
+            <span class="wipe-ghost">ENTER THE PINK ERA</span>
+          </div>
+          <div class="wipe-bottom">
+            <span class="wipe-display wipe-display--light">WITH HEART &amp; LOGIC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ACT 5: DEDICATED SELF-HEALING JOURNAL & DESIGN SENSE SECTION (Blush Pink)
+         Real Canva Pages from "Journal: A Manual to Yourself" by Shashwita Ranjan
+         ========================================================================= -->
+    <section id="journal" class="blush-section" data-theme-trigger="blush">
+      <div class="container-grid blush-intro">
+        <div class="blush-intro__col">
+          <span class="journal-section-eyebrow">✦ DESIGN SENSIBILITY · CANVA PRINT JOURNAL</span>
+          <p class="statement-large reveal-fade">
+            Good design is how a piece makes you feel before you read a word — I pair a sharp <span class="pink-highlight">eye for visual balance, typography &amp; color harmony</span> to craft my original self-healing journal, <span class="pink-highlight">“A Manual to Yourself”</span>, in Canva.
+          </p>
+          <p class="statement-sub reveal-fade">
+            Watercolor botanicals, scalloped blush frames, gingham textures, Polaroid memory prompts, and heartfelt typography — flip through 8 real pages from my work-in-progress print draft below.
+          </p>
+        </div>
+      </div>
+
+      <!-- Centerpiece Interactive Real-Page Flipper: "A Manual to Yourself" -->
+      <div class="container-grid journal-glimpse">
+        <div class="journal-card journal-card--real">
+          <div class="journal-card__info">
+            <span class="journal-pill">✦ IN PROGRESS · 8 REAL CANVA PAGES</span>
+            <h2 class="display-h2 journal-card__title">A MANUAL TO YOURSELF</h2>
+            <p class="body-copy">
+              <em>“An honest, quiet space designed by hand, with so much love — meant to be lived in, worn down, and filled with your raw, beautiful truths.”</em>
+            </p>
+            <p class="body-copy">
+              From hand-paired serif &amp; script headings to warm gingham backdrops, paperclip details, and gentle prompts, every page reflects my love for tactile visual storytelling and cohesive print design.
+            </p>
+
+            <!-- Active Page Meta & Navigation Controls -->
+            <div class="journal-meta-box">
+              <div class="journal-meta-top">
+                <span class="journal-page-badge" id="journalPageNum">COVER · 01 / 08</span>
+                <span class="journal-page-caption" id="journalPageTitle">Journal: A Manual to Yourself</span>
+              </div>
+              <p class="journal-page-note" id="journalPageNote">
+                Watercolor four-leaf clovers, pink cosmos blossoms &amp; a scalloped berry plaque over warm gingham plaid.
+              </p>
+              <div class="journal-nav-row">
+                <button type="button" class="journal-nav-btn" id="journalPrevBtn" aria-label="Previous journal page">← PREV</button>
+                <button type="button" class="journal-nav-btn" id="journalNextBtn" aria-label="Next journal page">NEXT →</button>
+                <button type="button" class="journal-nav-btn journal-nav-btn--pink" id="journalRandomBtn" aria-label="Pick a random journal page">✦ RANDOM PAGE</button>
+              </div>
+            </div>
+
+            <div class="journal-card__cta">
+              <a href="https://www.canva.com/design/DAHcGLqLO4M/cVmX0vR0CS88OMz8ClgScg/edit" target="_blank" rel="noopener noreferrer" class="split-cta">
+                <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-book"/></svg></span>
+                <span class="split-cta__pill"><span class="split-cta__label">OPEN CANVA DRAFT</span></span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Real High-Res Page Stage (Click to Zoom Lightbox!) -->
+          <div class="journal-book-col">
+            <div class="journal-stage" id="journalStage">
+              <button type="button" class="journal-sheet-btn" id="journalZoomBtn" aria-label="Expand journal page to full reading size">
+                <img src="assets/journal/page-01-cover.jpg" alt="Journal: A Manual to Yourself — Cover Page" id="journalActiveImg" class="journal-active-img" />
+                <span class="journal-zoom-pill">⤢ CLICK TO READ FULL SIZE</span>
+              </button>
+            </div>
+
+            <!-- Clickable 8-Page Thumbnail Strip -->
+            <div class="journal-thumbs" id="journalThumbs" role="tablist" aria-label="Choose a real journal page">
+              <button type="button" class="j-thumb is-active" data-page-idx="0" role="tab" aria-selected="true" aria-label="Cover: A Manual to Yourself">
+                <img src="assets/journal/page-01-cover.jpg" alt="Cover thumbnail" loading="lazy" />
+                <span>COVER</span>
+              </button>
+              <button type="button" class="j-thumb" data-page-idx="1" role="tab" aria-selected="false" aria-label="Page 2: Pink Hearts Endpaper">
+                <img src="assets/journal/page-02-hearts.png" alt="Page 2 hearts pattern" loading="lazy" />
+                <span>P.02</span>
+              </button>
+              <button type="button" class="j-thumb" data-page-idx="2" role="tab" aria-selected="false" aria-label="Page 4: What Is This Note Called?">
+                <img src="assets/journal/page-04-note.png" alt="Page 4 foreword note" loading="lazy" />
+                <span>P.04</span>
+              </button>
+              <button type="button" class="j-thumb" data-page-idx="3" role="tab" aria-selected="false" aria-label="Page 5: Gingham Bow Stamp Spread">
+                <img src="assets/journal/page-05-ribbon.jpg" alt="Page 5 ribbon bow gingham" loading="lazy" />
+                <span>P.05</span>
+              </button>
+              <button type="button" class="j-thumb" data-page-idx="4" role="tab" aria-selected="false" aria-label="Page 6: A Letter to Yourself">
+                <img src="assets/journal/page-06-letter.jpg" alt="Page 6 letter to yourself" loading="lazy" />
+                <span>P.06</span>
+              </button>
+              <button type="button" class="j-thumb" data-page-idx="5" role="tab" aria-selected="false" aria-label="Page 15: Smiley You Polaroid Prompt">
+                <img src="assets/journal/page-15-little-you.png" alt="Page 15 smiley you polaroid" loading="lazy" />
+                <span>P.15</span>
+              </button>
+              <button type="button" class="j-thumb" data-page-idx="6" role="tab" aria-selected="false" aria-label="Page 19: Tulip & Paperclip Note">
+                <img src="assets/journal/page-19-tulip-note.jpg" alt="Page 19 tulip note" loading="lazy" />
+                <span>P.19</span>
+              </button>
+              <button type="button" class="j-thumb" data-page-idx="7" role="tab" aria-selected="false" aria-label="Page 23: Daisy Waves Doodle Page">
+                <img src="assets/journal/page-23-doodle.jpg" alt="Page 23 doodle tag" loading="lazy" />
+                <span>P.23</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Signature Widget: Pink Shade Loom Switcher -->
+      <div class="container-grid palette-studio">
+        <div class="palette-studio__card">
+          <div class="palette-studio__copy">
+            <span class="micro-label">INTERACTIVE COSMIC LOOM PALETTE</span>
+            <h3 class="wide-h3">SPIN YOUR FAVORITE PINK</h3>
+            <p class="body-copy">Inspired by my <em>Cosmic Loom</em> color-theory game — tap a shade to remix the entire site’s pink accent and 3D WebGL lighting live.</p>
+          </div>
+          <div class="palette-swatches" role="radiogroup" aria-label="Choose portfolio pink shade">
+            <button type="button" class="swatch-btn is-active" data-pink="#ff98a2" data-hot="#d81b60" data-blush="#ffe4ec" aria-checked="true" role="radio">
+              <span class="swatch-btn__dot" style="background:#ff98a2"></span>
+              <span class="swatch-btn__name">LENIS BLUSH</span>
+              <span class="swatch-btn__hex">#FF98A2</span>
+            </button>
+            <button type="button" class="swatch-btn" data-pink="#ff6ea9" data-hot="#c2185b" data-blush="#ffd9ea" aria-checked="false" role="radio">
+              <span class="swatch-btn__dot" style="background:#ff6ea9"></span>
+              <span class="swatch-btn__name">BARBIE VELVET</span>
+              <span class="swatch-btn__hex">#FF6EA9</span>
+            </button>
+            <button type="button" class="swatch-btn" data-pink="#ffb3c6" data-hot="#c92a6a" data-blush="#fff0f5" aria-checked="false" role="radio">
+              <span class="swatch-btn__dot" style="background:#ffb3c6"></span>
+              <span class="swatch-btn__name">SAKURA MILK</span>
+              <span class="swatch-btn__hex">#FFB3C6</span>
+            </button>
+            <button type="button" class="swatch-btn" data-pink="#ff4fa3" data-hot="#b8005c" data-blush="#ffd6eb" aria-checked="false" role="radio">
+              <span class="swatch-btn__dot" style="background:#ff4fa3"></span>
+              <span class="swatch-btn__name">NEON FUCHSIA</span>
+              <span class="swatch-btn__hex">#FF4FA3</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ACT 6: FULL-VIEWPORT SIGNATURE PINK FOOTER (100svh Bookend!)
+         ========================================================================= -->
+    <footer id="contact" class="site-footer" data-theme-trigger="pink">
+      <div class="site-footer__inner">
+        <div class="site-footer__top">
+          <h2 class="display-h1 footer-headline">
+            <span>SHASHWITA IS</span>
+            <span class="footer-headline__cream">BUILDING BOLD</span>
+          </h2>
+          <button type="button" class="replay-btn" id="replayIntroBtn" aria-label="Replay opening blackletter animation">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-replay"/></svg>
+            <span>REPLAY OPENING</span>
+          </button>
+        </div>
+
+        <div class="site-footer__middle">
+          <div class="site-footer__cta-group">
+            <button type="button" class="split-cta split-cta--dark" id="openContactModalBtn">
+              <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-spark"/></svg></span>
+              <span class="split-cta__pill"><span class="split-cta__label">SEND A QUICK MESSAGE</span></span>
+            </button>
+
+            <div class="site-footer__cta-row">
+              <a href="mailto:shashwitaranjan2005@gmail.com" class="split-cta split-cta--dark">
+                <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-mail"/></svg></span>
+                <span class="split-cta__pill"><span class="split-cta__label">EMAIL DIRECT</span></span>
+              </a>
+
+              <button type="button" class="split-cta split-cta--dark" id="copyHandleBtn" data-copy="shashwitaranjan2005@gmail.com">
+                <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-heart"/></svg></span>
+                <span class="split-cta__pill"><span class="split-cta__label" id="copyBtnLabel">COPY EMAIL</span></span>
+              </button>
+
+              <a href="https://github.com/shashwitaranjan1" target="_blank" rel="noopener noreferrer" class="split-cta split-cta--dark">
+                <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-github"/></svg></span>
+                <span class="split-cta__pill"><span class="split-cta__label">GITHUB</span></span>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="display-h2 footer-subline">
+            OPEN TO COLLABS,<br/>INTERNSHIPS &amp; COOL IDEAS
+          </h3>
+        </div>
+
+        <div class="site-footer__bar">
+          <div class="footer-links">
+            <a href="mailto:shashwitaranjan2005@gmail.com">EMAIL</a>
+            <a href="https://github.com/shashwitaranjan1" target="_blank" rel="noopener noreferrer">GITHUB</a>
+            <a href="#blender" data-scroll-to="#blender">3D BLENDER LAB</a>
+            <a href="https://github.com/shashwitaranjan1/cosmic-loom-color-theory" target="_blank" rel="noopener noreferrer">COSMIC LOOM</a>
+            <a href="https://github.com/shashwitaranjan1/C_Project" target="_blank" rel="noopener noreferrer">GLITTER GLAM C</a>
+            <a href="https://github.com/shashwitaranjan1/100_days_coding_challeng" target="_blank" rel="noopener noreferrer">100 DAYS C</a>
+            <a href="https://www.canva.com/design/DAHcGLqLO4M/cVmX0vR0CS88OMz8ClgScg/edit" target="_blank" rel="noopener noreferrer">JOURNAL (CANVA)</a>
+          </div>
+          <div class="footer-credit">
+            <span>© 2026 SHASHWITA RANJAN</span>
+            <span aria-hidden="true">·</span>
+            <span>UPES CSE ’29</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- =========================================================================
+       PROJECT SPOTLIGHT MODAL (Opens when clicking any showcase card)
+       ========================================================================= -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">✕</button>
+      <div class="modal-dialog__meta">
+        <span class="modal-pill" id="modalTag">FEATURED</span>
+        <span class="modal-year" id="modalYear">2026</span>
+      </div>
+      <h3 class="display-h2 modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-highlights" id="modalHighlights"></div>
+      <div class="modal-stack" id="modalStack"></div>
+      <div class="modal-actions">
+        <button type="button" class="split-cta modal-play-btn" id="modalPlayBtn" hidden>
+          <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-spark"/></svg></span>
+          <span class="split-cta__pill"><span class="split-cta__label">▶ PLAY COSMIC LOOM</span></span>
+        </button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="split-cta" id="modalGithubLink">
+          <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use id="modalCtaIcon" href="#icon-github"/></svg></span>
+          <span class="split-cta__pill"><span class="split-cta__label" id="modalCtaLabel">OPEN ON GITHUB</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       PLAYABLE COSMIC LOOM ARCADE MODAL (Hosts Shashwita's real HTML5 game!)
+       ========================================================================= -->
+  <div class="modal-backdrop" id="gameModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle">
+    <div class="game-shell">
+      <div class="game-shell__bar">
+        <div class="game-shell__title-wrap">
+          <span class="modal-pill">LIVE PLAYABLE BUILD</span>
+          <h3 class="game-shell__title" id="gameModalTitle">NARAYANA’S COSMIC LOOM — VARNA-VYUHA</h3>
+        </div>
+        <div class="game-shell__controls">
+          <button type="button" class="studio-chip" id="gameRestartBtn">↻ RESTART</button>
+          <a href="assets/games/cosmic-loom.html" target="_blank" rel="noopener noreferrer" class="studio-chip">NEW TAB ↗</a>
+          <button type="button" class="modal-close modal-close--inline" id="gameCloseBtn" aria-label="Close Cosmic Loom game">✕</button>
+        </div>
+      </div>
+      <div class="game-shell__frame-wrap">
+        <iframe id="cosmicLoomFrame" class="game-shell__iframe" title="Playable Narayana's Cosmic Loom Color-Theory Game" src="about:blank"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       3D BLENDER FULLSCREEN STUDIO INSPECTOR & 4-SHADER SWITCHER MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="blenderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="inspectorTitle">
+    <div class="inspector-shell">
+      <div class="inspector-shell__top">
+        <div>
+          <span class="modal-pill">3D STUDIO INSPECTOR · BLENDER</span>
+          <h3 class="display-h2 inspector-shell__title" id="inspectorTitle">Alien Spaceship</h3>
+          <p class="inspector-shell__sub" id="inspectorSub">Mirrored Subdivision Hull · Sci-Fi Craft</p>
+        </div>
+        <div class="inspector-shell__top-right">
+          <span class="blender-card__stats" id="inspectorStats">301 VERTS · 576 TRIS · 588 EDGES</span>
+          <button type="button" class="modal-close modal-close--inline" id="blenderModalClose" aria-label="Close 3D studio inspector">✕</button>
+        </div>
+      </div>
+
+      <div class="inspector-shell__stage" id="inspectorViewport">
+        <canvas id="inspectorCanvas" class="inspector-shell__canvas"></canvas>
+        <div class="inspector-shell__float-tools">
+          <button type="button" class="studio-chip" id="inspectorZoomIn" aria-label="Zoom in">+ ZOOM</button>
+          <button type="button" class="studio-chip" id="inspectorZoomOut" aria-label="Zoom out">− ZOOM</button>
+          <button type="button" class="studio-chip is-active" id="inspectorSpin">SPIN: ON</button>
+          <button type="button" class="studio-chip" id="inspectorReset">RESET</button>
+        </div>
+      </div>
+
+      <div class="inspector-shell__controls">
+        <div class="inspector-control-group">
+          <span class="inspector-label">LIVE SHADER MODE</span>
+          <div class="shader-bar" role="group" aria-label="Switch 3D shader material">
+            <button type="button" class="shader-btn is-active" data-shader="0" aria-pressed="true">CLAY + HOVER WIRE</button>
+            <button type="button" class="shader-btn" data-shader="1" aria-pressed="false">PINK CHROME</button>
+            <button type="button" class="shader-btn" data-shader="2" aria-pressed="false">NEON WIREFRAME</button>
+            <button type="button" class="shader-btn" data-shader="3" aria-pressed="false">X-RAY SCAN</button>
+          </div>
+        </div>
+        <div class="inspector-control-group">
+          <span class="inspector-label">SWITCH MODEL</span>
+          <div class="model-switch-bar">
+            <button type="button" class="model-switch-btn is-active" data-switch-model="alien-spaceship">Spaceship</button>
+            <button type="button" class="model-switch-btn" data-switch-model="heart-head">Heart Head</button>
+            <button type="button" class="model-switch-btn" data-switch-model="guitar">Guitar</button>
+            <button type="button" class="model-switch-btn" data-switch-model="audio-cassette">Cassette</button>
+            <button type="button" class="model-switch-btn" data-switch-model="floppy-disk">Floppy</button>
+            <button type="button" class="model-switch-btn" data-switch-model="chair-table">Chair &amp; Table</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       SECRET EASTER EGG ARCADE MODAL: "HEART HEAD CATCH" MINI-GAME
+       ========================================================================= -->
+  <div class="modal-backdrop" id="heartGameModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="hgModalTitle">
+    <div class="arcade-shell">
+      <div class="arcade-shell__head">
+        <div>
+          <span class="modal-pill">♥ SECRET EASTER EGG</span>
+          <h3 class="display-h2 arcade-shell__title" id="hgModalTitle">HEART HEAD CATCH</h3>
+        </div>
+        <button type="button" class="modal-close modal-close--inline" id="heartGameCloseBtn" aria-label="Close Heart Head mini-game">✕</button>
+      </div>
+
+      <div class="arcade-hud">
+        <div class="arcade-stat"><span>SCORE</span><strong id="hgScore">0</strong></div>
+        <div class="arcade-stat"><span>COMBO</span><strong id="hgCombo">×1</strong></div>
+        <div class="arcade-stat"><span>TIME</span><strong id="hgTimer">30s</strong></div>
+        <div class="arcade-stat"><span>LIVES</span><strong id="hgLives">♥♥♥</strong></div>
+        <div class="arcade-stat"><span>BEST</span><strong id="hgBest">0</strong></div>
+      </div>
+
+      <div class="arcade-stage">
+        <canvas id="heartGameCanvas" width="640" height="420"></canvas>
+        <div class="arcade-overlay" id="hgOverlay">
+          <h4 class="display-h2 arcade-overlay__title" id="hgOverlayTitle">HEART HEAD CATCH ♥</h4>
+          <p class="arcade-overlay__sub" id="hgOverlaySub">Move with mouse, touch, or ← → keys. Catch pink hearts &amp; golden spools — dodge purple glitch cubes!</p>
+          <button type="button" class="split-cta" id="hgStartBtn">
+            <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-heart"/></svg></span>
+            <span class="split-cta__pill"><span class="split-cta__label">START 30S RUN</span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       IN-PAGE PINK VELVET CONTACT FORM MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-dialog contact-dialog">
+      <button type="button" class="modal-close" id="contactCloseBtn" aria-label="Close contact form">✕</button>
+      <span class="modal-pill">DIRECT TO SHASHWITARANJAN2005@GMAIL.COM</span>
+      <h3 class="display-h2 modal-title" id="contactModalTitle">SAY HELLO IN PINK</h3>
+      <p class="modal-desc">Got a game jam, 3D collab, internship opportunity, or design idea? Send a quick note straight from here.</p>
+
+      <form id="pinkContactForm" class="contact-form">
+        <div class="contact-topics" role="group" aria-label="Choose a topic">
+          <button type="button" class="topic-chip is-active" data-topic="Game / 3D Collab">Game / 3D Collab</button>
+          <button type="button" class="topic-chip" data-topic="Internship / Project">Internship</button>
+          <button type="button" class="topic-chip" data-topic="Design / Canva">Design / Journal</button>
+          <button type="button" class="topic-chip" data-topic="Just Saying Hi!">Just Saying Hi!</button>
+        </div>
+
+        <div class="contact-row">
+          <label class="contact-field">
+            <span>YOUR NAME</span>
+            <input type="text" name="name" id="cfName" required placeholder="Your name" autocomplete="name" />
+          </label>
+          <label class="contact-field">
+            <span>YOUR EMAIL</span>
+            <input type="email" name="email" id="cfEmail" required placeholder="you@example.com" autocomplete="email" />
+          </label>
+        </div>
+
+        <label class="contact-field">
+          <span>YOUR MESSAGE</span>
+          <textarea name="message" id="cfMessage" rows="4" required placeholder="Tell me what we’re building together..."></textarea>
+        </label>
+
+        <div class="contact-actions">
+          <button type="submit" class="split-cta" id="cfSubmitBtn">
+            <span class="split-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-mail"/></svg></span>
+            <span class="split-cta__pill"><span class="split-cta__label" id="cfSubmitLabel">SEND MESSAGE</span></span>
+          </button>
+          <button type="button" class="studio-chip" id="cfMailtoFallback">OPEN EMAIL APP ↗</button>
+        </div>
+        <p class="contact-status" id="cfStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       FULLSCREEN JOURNAL PAGE READING LIGHTBOX
+       ========================================================================= -->
+  <div class="modal-backdrop" id="journalLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-shell">
+      <div class="lightbox-shell__bar">
+        <div>
+          <span class="modal-pill" id="lightboxBadge">COVER · 01 / 08</span>
+          <h3 class="lightbox-shell__title" id="lightboxTitle">Journal: A Manual to Yourself</h3>
+        </div>
+        <div class="lightbox-shell__controls">
+          <button type="button" class="studio-chip" id="lightboxPrevBtn">← PREV</button>
+          <button type="button" class="studio-chip" id="lightboxNextBtn">NEXT →</button>
+          <button type="button" class="modal-close modal-close--inline" id="lightboxCloseBtn" aria-label="Close full-size journal page">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-shell__body">
+        <img src="assets/journal/page-01-cover.jpg" alt="Expanded journal page" id="lightboxImg" class="lightbox-shell__img" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="pink-toast" id="pinkToast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts: Lenis Smooth Scroll + Three.js r147 + Blender 3D Models + Arcade + Main Choreography -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://unpkg.com/three@0.147.0/build/three.min.js"></script>
+  <script src="webgl-bg.js"></script>
+  <script src="assets/models/blender-models.js"></script>
+  <script src="blender-gallery.js"></script>
+  <script src="heart-game.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

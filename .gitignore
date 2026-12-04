@@ -1,0 +1,7 @@
+resume/
+*.docx
+*.pptx
+*.blend
+.DS_Store
+Thumbs.db
+.vercel/
